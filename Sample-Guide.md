@@ -13,5 +13,5 @@ Sample text | Sample text | Sample text | Sample text |
 ### This is heading level 3
 This is a sample text.This is a sample text.This is a sample text.This is a sample text.This is a sample text.This is a sample text.This is a sample text.This is a sample text.This is a sample text.[Sample](www.google.com)
 
-[sirishamurthy08@gmail.com](mailto: sirishamurthy08@gmail.com)
+[please click here to send an email](mailto: sirishamurthy08@gmail.com)
 
