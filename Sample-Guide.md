@@ -1,7 +1,7 @@
 # Sample User Guide
 
-1. [Title] (This-is-heading-level-2)
-2. [Heading] (This-is-heading-level-3)
+1. [Title](#This-is-heading-level-2)
+2. [Heading](#This-is-heading-level-3)
 
 
 
